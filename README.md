@@ -47,6 +47,7 @@ These are the scripts that are run by default.
 - [rice-tailscale](/rice-tailscale) - downloads and runs install.sh for tailscale automatically
 - [rice-node](/rice-node) - installs nvm and a chosen Node.js version
 - [rice-claude](/rice-claude) - downloads and runs install.sh for the Claude Code CLI automatically
+- [rice-gh](/rice-gh) - adds the GitHub CLI apt repository and installs gh
 
 ## Help scripts
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DISTRO=$1
-NVM_FALLBACK="v0.40.8"
+NVM_FALLBACK="v0.42.0"
 source "$(dirname "${BASH_SOURCE[0]}")/../rice-source/rice-source.sh"
 rice_header "node"
 
@@ -11,7 +11,7 @@ function install_node {
     fi
 
     NODEVERSION=
-    read -p " Node version to install (e.g. 22, 24, lts) [lts]: " NODEVERSION
+    read -p " Node version to install (e.g. 24, 26, lts) [lts]: " NODEVERSION
     if [ -z "$NODEVERSION" ] ; then
         NODEVERSION="lts"
     fi

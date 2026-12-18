@@ -13,9 +13,11 @@ function print_info {
     cat /etc/*release 2>/dev/null
     echo "";
     git --version 2> /dev/null
-    python --version 2> /dev/null
-    pip --version 2> /dev/null
-    java -version 2> /dev/null
+    python3 --version 2> /dev/null
+    pip3 --version 2> /dev/null
+    if hash java 2> /dev/null ; then
+        java -version 2>&1
+    fi
 }
 
 print_info

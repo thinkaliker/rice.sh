@@ -1,5 +1,5 @@
 #!/bin/bash
-VERSION="0.7.0"
+VERSION="0.8.0"
 #add default scripts to this array
 DEFAULTSCRIPT=("rice-base" "rice-update" "rice.sh-tools")
 DISTRO=`lsb_release -is 2>/dev/null || cat /etc/*release 2>/dev/null | head -n1 || uname -s || uname -om`
